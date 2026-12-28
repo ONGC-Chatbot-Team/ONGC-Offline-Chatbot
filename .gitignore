@@ -1,10 +1,7 @@
-
-#ignoring the following files
-*.log
-*.pyc
-__pycache__/
+.venv/
 .env
-
-
-#allowing everything else
-!*
+__pycache__/
+*.pyc
+EPINET MANUAL.pdf
+chroma_db/
+models/
